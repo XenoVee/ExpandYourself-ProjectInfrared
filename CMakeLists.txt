@@ -3,6 +3,8 @@ project(ProjectInfrared)
 
 set(CMAKE_CXX_STANDARD 20)
 
+add_subdirectory(Server)
+
 include(FetchContent)
 FetchContent_Declare(SFML
         GIT_REPOSITORY https://github.com/SFML/SFML.git
@@ -18,7 +20,9 @@ add_executable(ProjectInfrared main.cpp
         Player.cpp
         Player.h
         Enemy.cpp
-        Enemy.h)
+        Enemy.h
+        Server/Server.cpp
+        Server/Server.h)
 
 #target_compile_features(ProjectInfrared PRIVATE cxx_std_17)
 target_link_libraries(ProjectInfrared PRIVATE SFML::Graphics)
