@@ -13,14 +13,14 @@ FetchContent_Declare(SFML
 FetchContent_MakeAvailable(SFML)
 
 add_executable(ProjectInfrared main.cpp
-        Engine/BaseObject.cpp
-        Engine/BaseObject.h
-        Engine/Player.cpp
-        Engine/Player.h
-        Engine/Enemy.cpp
-        Engine/Enemy.h
         Engine/World.cpp
-        Engine/World.h)
+        Engine/World.h
+        Engine/GameObject.cpp
+        Engine/GameObject.h
+        Engine/CircleObject.cpp
+        Engine/CircleObject.h
+        Engine/SquareObject.cpp
+        Engine/SquareObject.h)
 
 #target_compile_features(ProjectInfrared PRIVATE cxx_std_17)
 target_link_libraries(ProjectInfrared PRIVATE SFML::Graphics)

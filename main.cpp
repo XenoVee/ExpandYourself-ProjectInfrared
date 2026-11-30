@@ -1,16 +1,25 @@
 #include <iostream>
 #include <vector>
 
-#include "Engine/Player.h"
-#include "Engine/BaseObject.h"
-#include "Engine/Enemy.h"
 #include <SFML/Graphics.hpp>
+
+#include "Engine/World.h"
+#include "Engine/CircleObject.h"
+#include "Engine/SquareObject.h"
 
 int main()
 {
 	sf::RenderWindow window( sf::VideoMode( { 200, 200 } ), "SFML works!" );
-	sf::CircleShape shape( 100.f );
-	shape.setFillColor( sf::Color::Green );
+	World world( &window );
+
+
+	// sf::CircleShape shape( 100.f );
+	// shape.setFillColor( sf::Color::Green );
+	// window.draw( shape );
+	auto *test1 = new CircleObject(sf::Vector2<float>( { 40, 20} ), 50 );
+	auto *test2 = new SquareObject(sf::Vector2<float>( { 170, 122} ), 20 );
+	world.AddObject(test1);
+	world.AddObject(test2);
 
 	while ( window.isOpen() )
 	{
@@ -20,8 +29,10 @@ int main()
 				window.close();
 		}
 
+
+
 		window.clear();
-		window.draw( shape );
+		world.Update();
 		window.display();
 	}
 	return 0;

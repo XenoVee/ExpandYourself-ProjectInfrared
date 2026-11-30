@@ -3,16 +3,27 @@
 //
 
 #pragma once
+#include <SFML/Graphics.hpp>
+
+#include "GameObject.h"
 
 
 class World
 {
-	protected:
+
 
 	public:
-	World();
-	~World();
+	World(sf::RenderWindow *_window);
+	~World() = default;
 
-	Update();
+	void Update();
+	int AddObject(GameObject* object);
+	int RemoveObject(GameObject* object);
+
+protected:
+	sf::RenderWindow&	window;
+	std::vector<GameObject*>	objects;
+
+
 };
 
