@@ -2,9 +2,7 @@
 // Created by RosaA on 23/11/2026.
 //
 
-#ifndef PROJECTINFRARED_BASEOBJECT_H
-#define PROJECTINFRARED_BASEOBJECT_H
-
+#pragma once
 
 class BaseObject
 {
@@ -19,5 +17,3 @@ public:
 	char c{};
 };
 
-
-#endif //PROJECTINFRARED_BASEOBJECT_H
