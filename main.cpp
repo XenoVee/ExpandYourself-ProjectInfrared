@@ -21,6 +21,9 @@ int main()
 	world.AddObject(test1);
 	world.AddObject(test2);
 
+	sf::Vector2<float> move = {10, 0};
+	test1->Move(move);
+
 	while ( window.isOpen() )
 	{
 		while ( const std::optional event = window.pollEvent() )

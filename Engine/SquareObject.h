@@ -3,7 +3,7 @@
 //
 
 #pragma once
-#include "GameObject.h"
+#include "Entity.h"
 
 class SquareObject : public GameObject
 {

@@ -11,9 +11,6 @@ World::World(sf::RenderWindow *_window): window{*_window}
 
 void World::Update()
 {
-	// sf::CircleShape shape( 100.f );
-	// shape.setFillColor( sf::Color::Green );
-	// window.draw( shape );
 	for (const auto object : this->objects)
 	{
 		object->Update(this->window);
@@ -40,3 +37,10 @@ int World::RemoveObject(GameObject* object)
 	objects.erase(toRemove, objects.end());
 	return (0); //successful operation
 }
+
+GameObject* World::GetObject(const int index) const
+{
+	return this->objects[index];
+}
+
+

@@ -16,9 +16,11 @@ class World
 	World(sf::RenderWindow *_window);
 	~World() = default;
 
-	void Update();
-	int AddObject(GameObject* object);
-	int RemoveObject(GameObject* object);
+	void						Update();
+	int							AddObject(GameObject* object);
+	int							RemoveObject(GameObject* object);
+	[[nodiscard]] GameObject*	GetObject(int index) const;
+
 
 protected:
 	sf::RenderWindow&	window;

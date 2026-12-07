@@ -9,8 +9,6 @@ class GameObject
 {
 public:
 	GameObject() = default;
-	GameObject(float x, float y);
-	GameObject(sf::Vector2<float> _pos);
 
 	virtual ~GameObject() =	default;
 	virtual void Update(sf::RenderWindow &window) = 0;

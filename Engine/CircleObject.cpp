@@ -4,7 +4,9 @@
 
 #include "CircleObject.h"
 
-CircleObject::CircleObject(sf::Vector2<float> _pos, float _size)
+#include <iostream>
+
+CircleObject::CircleObject(const sf::Vector2<float> _pos, const float _size)
 {
 	this->size = _size;
 	this->position = _pos;
@@ -15,10 +17,7 @@ CircleObject::CircleObject(sf::Vector2<float> _pos, float _size)
 
 void CircleObject::Update(sf::RenderWindow &window)
 {
+	this->shape.setPosition(this->position);
+	this->Move({0.01, 0});
 	window.draw(this->shape);
 }
-
-// CircleObject::~CircleObject()
-// {
-// 	delete this->shape;
-// }
