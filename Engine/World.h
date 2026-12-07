@@ -13,17 +13,16 @@ class World
 
 
 	public:
-	World(sf::RenderWindow *_window);
+	World() = default;
 	~World() = default;
 
-	void						Update();
+	void						Update() const;
 	int							AddObject(GameObject* object);
 	int							RemoveObject(GameObject* object);
 	[[nodiscard]] GameObject*	GetObject(int index) const;
 
 
 protected:
-	sf::RenderWindow&	window;
 	std::vector<GameObject*>	objects;
 
 

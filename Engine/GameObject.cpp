@@ -6,10 +6,28 @@
 
 #include <iostream>
 
-void GameObject::Update(sf::RenderWindow& window)
+int GameObject::AddComponent(Component* component)
+{
+	if (component != nullptr)
+	{
+		this->components.push_back(component);
+		return 0;
+	}
+	return 1;
+}
+
+void GameObject::RemoveComponent(Component* component)
+{
+	if (component != nullptr)
+	{
+		
+	}
+}
+
+void GameObject::Update() const
 {
 	for (Component *component : components)
 	{
-		component->Run(window);
+		component->Run();
 	}
 }

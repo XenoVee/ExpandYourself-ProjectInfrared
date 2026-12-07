@@ -3,13 +3,10 @@
 //
 
 #pragma once
-#include <SFML/Graphics.hpp>
 
 class Component
 {
 public:
 	virtual ~Component() = default;
-
-	virtual void Run(sf::RenderWindow &window) = 0;
-private:
+	virtual void Run() = 0;
 };

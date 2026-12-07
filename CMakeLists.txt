@@ -17,8 +17,10 @@ add_executable(ProjectInfrared main.cpp
         Engine/World.h
         Engine/GameObject.cpp
         Engine/GameObject.h
-        Engine/Component.cpp
         Engine/Component.h
+        main.h
+        Engine/Components/position.cpp
+        Engine/Components/position.h
 )
 
 #target_compile_features(ProjectInfrared PRIVATE cxx_std_17)
