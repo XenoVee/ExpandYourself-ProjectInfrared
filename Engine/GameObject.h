@@ -11,7 +11,7 @@ public:
 	GameObject() = default;
 
 	virtual ~GameObject() =	default;
-	virtual void Update(sf::RenderWindow &window) = 0;
+	virtual void Update() = 0;
 
 protected:
 	sf::Vector2<float> position;

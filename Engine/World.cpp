@@ -5,15 +5,15 @@
 #include "World.h"
 #include <algorithm>
 
-World::World(sf::RenderWindow *_window): window{*_window}
-{
-}
+// World::World(sf::RenderWindow *_window): window{*_window}
+// {
+// }
 
 void World::Update()
 {
 	for (const auto object : this->objects)
 	{
-		object->Update(this->window);
+		object->Update();
 	}
 }
 

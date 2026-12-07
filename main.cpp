@@ -6,11 +6,13 @@
 #include "Engine/World.h"
 #include "Engine/CircleObject.h"
 #include "Engine/SquareObject.h"
+#include "main.h"
+
 
 int main()
 {
-	sf::RenderWindow window( sf::VideoMode( { 200, 200 } ), "SFML works!" );
-	World world( &window );
+	window.create( sf::VideoMode( { 200, 200 } ), "SFML works!" );
+	World world{ };
 
 
 	// sf::CircleShape shape( 100.f );

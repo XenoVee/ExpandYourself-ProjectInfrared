@@ -13,7 +13,7 @@ class World
 
 
 	public:
-	World(sf::RenderWindow *_window);
+	World() = default;
 	~World() = default;
 
 	void						Update();
@@ -23,7 +23,7 @@ class World
 
 
 protected:
-	sf::RenderWindow&	window;
+	// sf::RenderWindow&	window;
 	std::vector<GameObject*>	objects;
 
 

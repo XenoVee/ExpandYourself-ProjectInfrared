@@ -22,7 +22,8 @@ add_executable(ProjectInfrared main.cpp
         Engine/SquareObject.cpp
         Engine/SquareObject.h
         Engine/Entity.cpp
-        Engine/Entity.h)
+        Engine/Entity.h
+        main.h)
 
 #target_compile_features(ProjectInfrared PRIVATE cxx_std_17)
 target_link_libraries(ProjectInfrared PRIVATE SFML::Graphics)

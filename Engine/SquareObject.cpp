@@ -3,6 +3,7 @@
 //
 
 #include "SquareObject.h"
+#include "../main.h"
 
 SquareObject::SquareObject(sf::Vector2<float> _pos, float _size)
 {
@@ -13,7 +14,7 @@ SquareObject::SquareObject(sf::Vector2<float> _pos, float _size)
 	this->shape.setPosition(this->position);
 }
 
-void SquareObject::Update(sf::RenderWindow& window)
+void SquareObject::Update()
 {
 	window.draw(this->shape);
 }

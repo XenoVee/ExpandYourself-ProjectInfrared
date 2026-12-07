@@ -9,7 +9,7 @@ class SquareObject : public GameObject
 {
 public:
 	SquareObject(sf::Vector2<float> _pos, float _size);
-	void Update(sf::RenderWindow &window) override;
+	void Update() override;
 
 
 protected:
