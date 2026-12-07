@@ -2,14 +2,13 @@
 #include <vector>
 
 #include <SFML/Graphics.hpp>
-
 #include "Engine/World.h"
-#include "Engine/CircleObject.h"
-#include "Engine/SquareObject.h"
+
+sf::RenderWindow window;
 
 int main()
 {
-	sf::RenderWindow window( sf::VideoMode( { 200, 200 } ), "SFML works!" );
+	window.create( sf::VideoMode( { 200, 200 } ), "SFML works!" );
 	World world( &window );
 
 

@@ -5,15 +5,18 @@
 #pragma once
 #include <SFML/Graphics.hpp>
 
+#include "Component.h"
+
 class GameObject
 {
 public:
 	GameObject() = default;
 
 	virtual ~GameObject() =	default;
-	virtual void Update(sf::RenderWindow &window) = 0;
+	void Update(sf::RenderWindow &window);
 
 protected:
+	std::vector<Component*> components;
 	sf::Vector2<float> position;
 
 };

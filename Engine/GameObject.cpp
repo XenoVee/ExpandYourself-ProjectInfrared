@@ -6,3 +6,10 @@
 
 #include <iostream>
 
+void GameObject::Update(sf::RenderWindow& window)
+{
+	for (Component *component : components)
+	{
+		component->Run(window);
+	}
+}
