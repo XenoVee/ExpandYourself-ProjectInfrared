@@ -30,7 +30,7 @@ int World::RemoveObject(GameObject* object)
 	{
 		return (1); //object wasn't in list
 	}
-	objects.erase(toRemove, objects.end());
+	this->objects.erase(toRemove, this->objects.end());
 	return (0); //successful operation
 }
 

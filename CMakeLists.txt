@@ -21,6 +21,10 @@ add_executable(ProjectInfrared main.cpp
         main.h
         Engine/Components/position.cpp
         Engine/Components/position.h
+        Engine/Components/CircleRenderer.cpp
+        Engine/Components/CircleRenderer.h
+        Engine/Components/MoveLeft.cpp
+        Engine/Components/MoveLeft.h
 )
 
 #target_compile_features(ProjectInfrared PRIVATE cxx_std_17)

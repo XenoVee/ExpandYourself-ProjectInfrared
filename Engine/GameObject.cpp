@@ -16,12 +16,15 @@ int GameObject::AddComponent(Component* component)
 	return 1;
 }
 
-void GameObject::RemoveComponent(Component* component)
+int GameObject::RemoveComponent(Component* component)
 {
-	if (component != nullptr)
+	auto toRemove = std::remove(this->components.begin(), this->components.end(), component);
+	if (toRemove == this->components.end())
 	{
-		
+		return (1); //object wasn't in list
 	}
+	this->components.erase(toRemove, components.end());
+	return (0); //successful operation
 }
 
 void GameObject::Update() const

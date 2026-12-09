@@ -3,17 +3,17 @@
 //
 
 #pragma  once
-#include "../component.h"
+#include "../Component.h"
 #include <SFML/Graphics.hpp>
 
 
-class position : public Component
+class Position : public Component
 {
 public:
 	void Run() override;
-	[[nodiscard]] sf::Vector2f GetPosition() const;
+	[[nodiscard]] sf::Vector2<float> GetPosition() const;
 	sf::Vector2<float> SetPosition(sf::Vector2<float> _pos);
 	sf::Vector2<float> SetPosition(float x, float y);
 protected:
-	sf::Vector2f pos;
+	sf::Vector2<float> pos;
 };

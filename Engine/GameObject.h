@@ -14,7 +14,7 @@ public:
 
 	virtual ~GameObject() =	default;
 	int AddComponent(Component* component);
-	void RemoveComponent(Component* component);
+	int RemoveComponent(Component* component);
 	template<typename T>
 	T* GetComponent() const
 	{
