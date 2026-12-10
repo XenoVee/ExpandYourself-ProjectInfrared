@@ -14,8 +14,6 @@ public:
 	CircleRenderer(Position* _pos);
 	void Run() override;
 
-	// sf::Vector2<float>	SetPosition(sf::Vector2<float> position);
-	// sf::Vector2<float>	GetPosition() const;
 	sf::Color			SetColor(sf::Color color);
 	sf::Color			GetColor() const;
 	float				GetRadius() const;
