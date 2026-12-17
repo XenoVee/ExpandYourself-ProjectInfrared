@@ -13,7 +13,13 @@ FetchContent_Declare(SFML
         EXCLUDE_FROM_ALL
         SYSTEM)
 FetchContent_MakeAvailable(SFML)
+include(FetchContent)
+FetchContent_Declare(asiocmake
+        GIT_REPOSITORY "https://github.com/OlivierLDff/asio.cmake"
+        GIT_TAG "main"
+)
 
+FetchContent_MakeAvailable(asiocmake)
 add_executable(ProjectInfrared main.cpp
         BaseObject.cpp
         BaseObject.h
@@ -23,6 +29,7 @@ add_executable(ProjectInfrared main.cpp
         Enemy.h
         Server/Server.cpp
         Server/Server.h)
+
 
 #target_compile_features(ProjectInfrared PRIVATE cxx_std_17)
 target_link_libraries(ProjectInfrared PRIVATE SFML::Graphics)

@@ -1,6 +1,8 @@
-#include <asio.hpp>
 #include <iostream>
 #include <thread>
+
+#include <asio.hpp>
+
 
 #include "Server.h"
 
